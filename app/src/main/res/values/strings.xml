@@ -1,0 +1,337 @@
+<resources>
+    <!-- Tên ứng dụng & điều hướng -->
+    <string name="app_name">Cuộc gọi thông minh</string>
+    <string name="app_full_title">Quản Lý Cuộc Gọi Thông Minh</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_calls">Cuộc gọi</string>
+    <string name="nav_protect">Bảo vệ</string>
+    <string name="nav_lookup">Tra cứu</string>
+    <string name="nav_ai_chat">Trợ lý AI</string>
+    <string name="nav_blocklist">Danh sách chặn</string>
+    <string name="nav_whitelist">Danh sách tin cậy</string>
+    <string name="nav_stats">Thống kê</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="cd_back">Quay lại</string>
+
+    <!-- Thông báo hệ thống -->
+    <string name="channel_blocked_name">Cuộc gọi đã chặn</string>
+    <string name="channel_blocked_desc">Thông báo im lặng khi cuộc gọi làm phiền bị chặn</string>
+    <string name="channel_warn_name">Cảnh báo Spam &amp; Lừa đảo</string>
+    <string name="channel_warn_desc">Cảnh báo khi có cuộc gọi nghi ngờ spam hoặc tiếp thị</string>
+    <string name="notif_blocked_title">Đã chặn cuộc gọi từ %1$s</string>
+    <string name="notif_warn_title">Cảnh báo nghi ngờ spam: %1$s</string>
+    <string name="notif_body_format">%1$s • Độ tin cậy %2$d%% • %3$s</string>
+
+    <!-- Trang chủ -->
+    <string name="cd_protection_banner">Biểu ngữ bảo vệ cuộc gọi</string>
+    <string name="protection_active">Đang bảo vệ</string>
+    <string name="protection_paused">Đã tắt bảo vệ</string>
+    <string name="home_mode_privacy_format">Chế độ: %1$s • Bảo mật ưu tiên cục bộ</string>
+    <string name="screening_role_granted">Quyền sàng lọc cuộc gọi đang bật</string>
+    <string name="screening_role_missing">Đặt làm ứng dụng ID người gọi &amp; chống spam</string>
+    <string name="screening_role_desc">Android yêu cầu cấp quyền ứng dụng ID người gọi &amp; chống spam để sàng lọc số lạ hoặc spam trước khi đổ chuông.</string>
+    <string name="grant_screening_role">Kích hoạt sàng lọc cuộc gọi</string>
+    <string name="calls_screened">Đã sàng lọc</string>
+    <string name="spam_detected">Cảnh báo spam</string>
+    <string name="calls_blocked">Đã chặn</string>
+    <string name="trusted_numbers">Số tin cậy</string>
+    <string name="ask_ai_analyst">Trợ lý AI Phân tích An toàn Cuộc gọi</string>
+    <string name="ask_ai_subtitle">Phân tích kịch bản lừa đảo, số lạ &amp; quy tắc chặn với Gemini</string>
+    <string name="quick_actions">Quản lý &amp; Thống kê</string>
+    <string name="samsung_one_ui_ready">Tương thích Galaxy / One UI</string>
+    <string name="device_battery_unrestricted">%1$s %2$s • Pin: Không hạn chế</string>
+    <string name="device_battery_restricted">%1$s %2$s • Đang tối ưu pin — nhấn để cho phép chạy nền</string>
+    <string name="latest_alerts">Hoạt động sàng lọc gần đây</string>
+    <string name="no_alerts_yet">Chưa có cuộc gọi nào được sàng lọc. Cuộc gọi đến được hệ thống sàng lọc hoặc kiểm tra thử trong Tra cứu sẽ hiển thị tại đây.</string>
+    <string name="one_ui_standard_android">Android tiêu chuẩn (%1$s)</string>
+    <string name="one_ui_hint_format">%1$s • Android %2$s</string>
+    <string name="android_call_protection">Bảo vệ cuộc gọi Android</string>
+
+    <!-- Danh mục, nguồn nhận diện, hành động & mã lý do -->
+    <string name="cat_safe">AN TOÀN</string>
+    <string name="cat_unknown">CHƯA XÁC ĐỊNH</string>
+    <string name="cat_suspected_spam">NGHI NGỜ SPAM</string>
+    <string name="cat_telemarketing">TIẾP THỊ</string>
+    <string name="cat_scam">LỪA ĐẢO</string>
+    <string name="cat_confirmed_spam">SPAM XÁC NHẬN</string>
+    <string name="cat_user_blocked">ĐÃ CHẶN</string>
+
+    <string name="identity_verified">Nguồn đã xác minh</string>
+    <string name="identity_community">Cộng đồng báo cáo</string>
+    <string name="identity_algorithmic">Tín hiệu thuật toán</string>
+    <string name="identity_unknown">Chưa xác thực / Không rõ</string>
+
+    <string name="action_allowed">Cho phép</string>
+    <string name="action_warned">Cảnh báo</string>
+    <string name="action_blocked_silent">Chặn (Im lặng)</string>
+    <string name="action_blocked_rejected">Chặn (Từ chối)</string>
+
+    <string name="reason_protection_disabled">Đã tắt bảo vệ tổng</string>
+    <string name="reason_emergency_bypass">Số khẩn cấp luôn được cho phép</string>
+    <string name="reason_whitelist_priority">Ưu tiên danh sách tin cậy</string>
+    <string name="reason_user_blacklist_exact">Trùng chính xác danh sách chặn</string>
+    <string name="reason_user_blacklist_prefix">Trùng đầu số trong danh sách chặn</string>
+    <string name="reason_custom_rule_prefix">Quy tắc đầu số tùy chỉnh</string>
+    <string name="reason_custom_rule_range">Quy tắc dải số tùy chỉnh</string>
+    <string name="reason_custom_rule_international">Quy tắc cuộc gọi quốc tế</string>
+    <string name="reason_custom_rule_hidden">Quy tắc số ẩn / giấu số</string>
+    <string name="reason_repeated_unwanted_caller">Gọi lặp lại nhiều lần bất thường</string>
+    <string name="reason_confirmed_scam_db">Cơ sở dữ liệu lừa đảo đã xác nhận</string>
+    <string name="reason_confirmed_spam_db">Cơ sở dữ liệu spam đã xác nhận</string>
+    <string name="reason_community_threshold_exceeded">Vượt ngưỡng báo cáo cộng đồng</string>
+    <string name="reason_telemarketing_pattern">Dấu hiệu tiếp thị, quảng cáo</string>
+    <string name="reason_algorithmic_prefix_risk">Đầu số mạng ảo có rủi ro</string>
+    <string name="reason_shortcode_premium_risk">Đầu số dịch vụ 1900</string>
+    <string name="reason_fail_open_unavailable">Mở an toàn khi thiếu dữ liệu</string>
+    <string name="reason_unknown_default_allow">Số chưa xác định (mặc định cho phép)</string>
+
+    <!-- Cuộc gọi gần đây -->
+    <string name="search_number_hint">Tìm theo số điện thoại hoặc nhãn…</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_blocked">Đã chặn</string>
+    <string name="filter_spam">Spam / Cảnh báo</string>
+    <string name="filter_allowed">Cho phép</string>
+    <string name="filter_unknown">Chưa rõ</string>
+    <string name="date_all">Mọi thời gian</string>
+    <string name="date_24h">24 giờ qua</string>
+    <string name="date_7d">7 ngày qua</string>
+    <string name="no_calls_recorded">Không có bản ghi sàng lọc nào phù hợp bộ lọc.</string>
+    <string name="false_positive_reported">Đã báo cáo nhận diện nhầm (An toàn)</string>
+    <string name="report_false_positive">Nhận diện nhầm</string>
+    <string name="add_to_blocklist">Chặn</string>
+    <string name="add_to_whitelist">Tin cậy</string>
+    <string name="btn_ai_short">Hỏi AI</string>
+    <string name="cd_delete_record">Xóa bản ghi</string>
+    <string name="reasons_prefix">Lý do: %1$s</string>
+    <string name="call_meta_format">%1$s • %2$d%% • %3$s</string>
+    <string name="ai_prompt_analyze_call">Phân tích cuộc gọi từ số %1$s (phân loại: %2$s, lý do: %3$s). Có dấu hiệu rủi ro hay lừa đảo nào không?</string>
+
+    <!-- Bảo vệ chống spam -->
+    <string name="master_protection">Bật bảo vệ chống spam</string>
+    <string name="blocking_mode">Chế độ chặn</string>
+    <string name="mode_disabled">Đã tắt</string>
+    <string name="mode_warning_only">Chỉ cảnh báo</string>
+    <string name="mode_automatic">Tự động chặn</string>
+    <string name="mode_aggressive">Chặn nghiêm ngặt</string>
+    <string name="mode_custom">Tùy chỉnh</string>
+    <string name="sensitivity_label">Độ nhạy phát hiện: %1$d%%</string>
+    <string name="category_switches">Danh mục bảo vệ</string>
+    <string name="switch_block_scam">Cuộc gọi lừa đảo đã xác nhận</string>
+    <string name="switch_block_known_spam">Số spam đã biết</string>
+    <string name="switch_block_telemarketing">Tiếp thị, quảng cáo</string>
+    <string name="switch_block_repeated">Gọi lặp lại làm phiền (%1$d+ lần / 15 phút)</string>
+    <string name="switch_block_hidden">Số ẩn / Không hiển thị số</string>
+    <string name="switch_block_international">Số quốc tế (ngoài +84)</string>
+    <string name="switch_whitelist_override">Ưu tiên danh sách tin cậy</string>
+    <string name="test_engine_title">Kiểm tra bộ lọc cục bộ (Chạy thử)</string>
+    <string name="dry_run_input_label">Số điện thoại hoặc PRIVATE</string>
+    <string name="run_dry_test">Chạy thử sàng lọc</string>
+    <string name="dry_run_decision_format">Quyết định: %1$s (%2$d ms)</string>
+    <string name="custom_rules">Quy tắc tùy chỉnh</string>
+    <string name="add_rule">Thêm quy tắc</string>
+    <string name="cd_delete_rule">Xóa quy tắc</string>
+    <string name="rule_summary_format">%1$s • Mẫu: %2$s • %3$s</string>
+    <string name="dialog_create_rule_title">Tạo quy tắc sàng lọc</string>
+    <string name="rule_name_label">Tên quy tắc</string>
+    <string name="rule_pattern_label">Mẫu số (vd: +841900 hoặc 8000-8999)</string>
+    <string name="rule_type_prefix">Đầu số</string>
+    <string name="rule_type_range">Dải số</string>
+    <string name="rule_type_international">Quốc tế</string>
+    <string name="rule_type_hidden">Số ẩn</string>
+    <string name="rule_type_repeated">Gọi lặp lại</string>
+    <string name="rule_action_allow">Cho phép</string>
+    <string name="rule_action_warn">Cảnh báo</string>
+    <string name="rule_action_block">Chặn</string>
+    <string name="btn_save">Lưu</string>
+    <string name="btn_cancel">Hủy</string>
+
+    <!-- Danh sách chặn & Danh sách tin cậy -->
+    <string name="add_entry">Thêm mục</string>
+    <string name="filter_numbers">Số cụ thể</string>
+    <string name="filter_prefixes">Đầu số</string>
+    <string name="filter_temporary">Tạm thời</string>
+    <string name="delete_selected_count">Xóa mục đã chọn (%1$d)</string>
+    <string name="blocklist_empty">Danh sách chặn đang trống. Hãy thêm số điện thoại, đầu số (vd: +841900) hoặc chặn tạm thời.</string>
+    <string name="block_entry_meta_format">%1$s • %2$s • %3$s</string>
+    <string name="block_type_prefix">Đầu số</string>
+    <string name="block_type_exact">Số chính xác</string>
+    <string name="expires_format">Hết hạn: %1$s</string>
+    <string name="dialog_add_block_title">Thêm vào danh sách chặn</string>
+    <string name="label_prefix_hint">Đầu số (vd: +841900)</string>
+    <string name="label_phone_number">Số điện thoại</string>
+    <string name="label_note">Nhãn / Ghi chú</string>
+    <string name="switch_prefix_match">Khớp theo đầu số</string>
+    <string name="duration_permanent">Vĩnh viễn</string>
+    <string name="duration_24h">24 giờ</string>
+    <string name="duration_7d">7 ngày</string>
+    <string name="btn_block">Chặn</string>
+    <string name="import_from_contacts">Nhập từ danh bạ</string>
+    <string name="whitelist_empty">Danh sách tin cậy đang trống. Liên hệ tin cậy, số yêu thích và số khẩn cấp sẽ được ưu tiên bỏ qua quy tắc chặn spam.</string>
+    <string name="whitelist_meta_format">%1$s • Ghi đè ưu tiên: %2$s</string>
+    <string name="value_yes">Có</string>
+    <string name="value_no">Không</string>
+    <string name="dialog_add_whitelist_title">Thêm số tin cậy</string>
+    <string name="label_display_name">Tên hiển thị</string>
+    <string name="trust_trusted_contact">Liên hệ tin cậy</string>
+    <string name="trust_favorite">Yêu thích</string>
+    <string name="trust_emergency">Khẩn cấp</string>
+    <string name="trust_custom">Tùy chỉnh</string>
+    <string name="btn_trust">Tin cậy</string>
+    <string name="group_custom">Tùy chỉnh</string>
+    <string name="reason_manual_block">Chặn thủ công</string>
+    <string name="reason_blocked_from_calls">Chặn từ lịch sử cuộc gọi</string>
+    <string name="reason_blocked_from_lookup">Chặn từ tra cứu số</string>
+
+    <!-- Tra cứu số & Thống kê -->
+    <string name="lookup_hint">Nhập số Việt Nam hoặc quốc tế (vd: 0901234567, +841900…)</string>
+    <string name="lookup_preview_format">Chuẩn E.164: %1$s • %2$s</string>
+    <string name="query_external_toggle">Tra cứu máy chủ mở rộng (nếu đã cấu hình)</string>
+    <string name="lookup_button">Kiểm tra số</string>
+    <string name="lookup_confidence_reports_format">Độ tin cậy: %1$d%% • %2$s</string>
+    <string name="lookup_source_format">Nguồn dữ liệu: %1$s</string>
+    <string name="lookup_remote_format">Máy chủ mở rộng: %1$s</string>
+    <string name="report_spam_button">Báo cáo spam</string>
+    <string name="analyze_with_ai">Phân tích sâu với AI</string>
+    <string name="dialog_report_title">Gửi báo cáo cộng đồng</string>
+    <string name="report_details_hint">Chi tiết (vd: giả mạo ngân hàng, chào bán bảo hiểm)</string>
+    <string name="btn_submit">Gửi báo cáo</string>
+    <string name="ai_prompt_analyze_number">Hãy phân tích số điện thoại %1$s (%2$s, nhà mạng: %3$s, phân loại cục bộ: %4$s, độ tin cậy: %5$d%%, nguồn nhận diện: %6$s). Tôi nên xử lý thế nào?</string>
+    <string name="carrier_unknown">chưa rõ</string>
+    <string name="daily_blocked">Hoạt động sàng lọc 7 ngày qua</string>
+    <string name="chart_legend">Đỏ: Đã chặn • Xanh dương: Cho phép / Cảnh báo (7 ngày gần nhất)</string>
+    <string name="category_breakdown">Phân bổ danh mục</string>
+    <string name="no_screening_events">Chưa có sự kiện sàng lọc nào.</string>
+    <string name="local_db_stats">Cơ sở dữ liệu ngoại tuyến &amp; Đồng bộ</string>
+    <string name="stats_screened_events">Sự kiện đã sàng lọc: %1$d</string>
+    <string name="stats_trusted_entries">Số trong danh sách tin cậy: %1$d</string>
+    <string name="stats_reputation_records">Hồ sơ uy tín số đã lưu: %1$d</string>
+    <string name="stats_last_sync">Đồng bộ gần nhất: %1$s (%2$s)</string>
+    <string name="stats_last_sync_offline">Đồng bộ gần nhất: Chế độ ngoại tuyến cục bộ</string>
+    <string name="btn_run_sync">Kiểm tra bảo trì &amp; đồng bộ</string>
+    <string name="sync_status_idle">Sẵn sàng</string>
+    <string name="sync_status_success">Thành công</string>
+    <string name="sync_status_failed">Thất bại</string>
+    <string name="sync_status_offline_skipped">Bỏ qua (Ngoại tuyến)</string>
+
+    <!-- Cài đặt, Sao lưu & Quyền riêng tư -->
+    <string name="language_label">Ngôn ngữ</string>
+    <string name="language_vi">Tiếng Việt</string>
+    <string name="language_en">English</string>
+    <string name="theme_label">Giao diện</string>
+    <string name="theme_system">Theo hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="dynamic_color_label">Màu động One UI / Material</string>
+    <string name="privacy_and_network">Quyền riêng tư &amp; Đồng bộ tùy chọn</string>
+    <string name="consent_remote_lookup">Đồng ý cho phép tra cứu &amp; đồng bộ từ xa (tùy chọn)</string>
+    <string name="enable_online_lookup">Bật tra cứu uy tín số trực tuyến</string>
+    <string name="enable_auto_sync">Bật tự động đồng bộ nền</string>
+    <string name="remote_url_label">URL API uy tín số HTTPS tùy chọn</string>
+    <string name="btn_save_endpoint">Lưu địa chỉ máy chủ</string>
+    <string name="samsung_system_links">Liên kết cài đặt Samsung Galaxy &amp; Android</string>
+    <string name="btn_default_caller_id_app">Ứng dụng ID người gọi &amp; chống spam mặc định</string>
+    <string name="btn_battery_optimization">Cài đặt tối ưu hóa pin</string>
+    <string name="btn_app_info_permissions">Thông tin ứng dụng &amp; Quyền ứng dụng</string>
+    <string name="backup_and_restore">Sao lưu, Khôi phục &amp; Dữ liệu</string>
+    <string name="export_backup">Sao lưu JSON</string>
+    <string name="import_backup">Khôi phục JSON</string>
+    <string name="privacy_policy_title">Chính sách Quyền riêng tư &amp; Quyền</string>
+    <string name="delete_all_data">Xóa toàn bộ dữ liệu cục bộ</string>
+    <string name="privacy_policy_body">Cuộc gọi thông minh hoạt động theo nguyên tắc ưu tiên cục bộ.\n\n• Sàng lọc cuộc gọi chạy hoàn toàn ngoại tuyến dựa trên cơ sở dữ liệu Room trên thiết bị. Số gọi đến không bị gửi ra ngoài trong quá trình sàng lọc.\n• Không bao giờ ghi âm cuộc gọi hay đọc tin nhắn SMS.\n• Danh bạ tin cậy và lịch sử sàng lọc không bao giờ bị tải lên máy chủ.\n• Tra cứu mở rộng và Trợ lý AI Gemini chỉ gửi yêu cầu khi bạn chủ động thao tác.\n• Quyền ứng dụng: BIND_CALL_SCREENING_SERVICE (sàng lọc cuộc gọi), POST_NOTIFICATIONS (hiển thị cảnh báo), READ_CONTACTS (tùy chọn khi bạn nhập liên hệ vào danh sách tin cậy).</string>
+    <string name="btn_close">Đóng</string>
+    <string name="dialog_erase_title">Xóa toàn bộ dữ liệu cục bộ?</string>
+    <string name="dialog_erase_body">Thao tác này sẽ xóa vĩnh viễn toàn bộ lịch sử sàng lọc, danh sách chặn, danh sách tin cậy, quy tắc và báo cáo cục bộ.</string>
+    <string name="btn_erase_everything">Xóa tất cả</string>
+
+    <!-- Trợ lý AI Gemini -->
+    <string name="ai_high_thinking_label">Suy luận chuyên sâu</string>
+    <string name="ai_high_thinking_desc">Phân tích kỹ các tình huống lừa đảo và quy tắc phức tạp</string>
+    <string name="ai_quick_prompt_1">Cách nhận biết cuộc gọi giả mạo ngân hàng hoặc công an?</string>
+    <string name="ai_quick_prompt_2">Tôi có nên chặn đầu số +841900 không?</string>
+    <string name="ai_quick_prompt_3">Giải thích chiêu trò lừa đảo nháy máy quốc tế Wangiri</string>
+    <string name="ai_welcome_msg">Xin chào! Tôi là Trợ lý AI An toàn Cuộc gọi của Cuộc gọi thông minh. Hãy nhập số điện thoại đáng ngờ, mô tả nội dung cuộc gọi hoặc hỏi cách thiết lập quy tắc chặn và danh sách tin cậy.</string>
+    <string name="ai_thinking_deep">Đang suy luận chuyên sâu…</string>
+    <string name="ai_thinking_fast">Đang phân tích…</string>
+    <string name="ai_deep_badge">Phân tích Suy luận Chuyên sâu</string>
+    <string name="ai_input_hint">Hỏi về số lạ, kịch bản lừa đảo hoặc quy tắc chặn…</string>
+    <string name="cd_send_message">Gửi tin nhắn</string>
+    <string name="cd_clear_chat">Xóa cuộc trò chuyện</string>
+    <string name="btn_dismiss">Đóng</string>
+    <string name="ai_empty_error">Trợ lý AI không trả về nội dung. Vui lòng thử lại.</string>
+    <string name="ai_timeout_error">Hết thời gian chờ phản hồi. Hãy thử tắt Suy luận chuyên sâu hoặc kiểm tra kết nối mạng.</string>
+    <string name="ai_generic_error">Không thể phân tích với AI. Vui lòng thử lại.</string>
+
+    <!-- Thông báo thao tác, lỗi & định dạng số -->
+    <string name="msg_added_blocklist">Đã thêm vào danh sách chặn</string>
+    <string name="msg_removed_blocklist">Đã xóa %1$d mục khỏi danh sách chặn</string>
+    <string name="msg_unblocked">Đã bỏ chặn %1$s</string>
+    <string name="msg_added_whitelist">Đã thêm vào danh sách tin cậy</string>
+    <string name="msg_removed_whitelist">Đã xóa %1$d mục khỏi danh sách tin cậy</string>
+    <string name="msg_contact_import_failed">Liên hệ đã chọn không có số điện thoại hoặc chưa được cấp quyền.</string>
+    <string name="msg_report_recorded">Đã ghi nhận báo cáo (%1$s)</string>
+    <string name="msg_report_failed">Gửi báo cáo thất bại</string>
+    <string name="msg_false_positive_updated">Đã đánh dấu an toàn (Cập nhật nhận diện nhầm)</string>
+    <string name="msg_rule_saved">Đã lưu quy tắc</string>
+    <string name="msg_invalid_rule">Quy tắc không hợp lệ</string>
+    <string name="msg_backup_exported">Đã xuất tệp sao lưu JSON</string>
+    <string name="msg_backup_imported">Đã khôi phục %1$d số chặn, %2$d số tin cậy, %3$d quy tắc</string>
+    <string name="msg_import_failed">Khôi phục dữ liệu thất bại</string>
+    <string name="msg_all_data_deleted">Đã xóa toàn bộ nhật ký, danh sách và báo cáo cục bộ.</string>
+    <string name="msg_sync_completed">Đã hoàn tất kiểm tra bảo trì &amp; đồng bộ.</string>
+    <string name="msg_enter_phone_number">Vui lòng nhập số điện thoại.</string>
+    <string name="msg_lookup_failed">Tra cứu số thất bại</string>
+    <string name="msg_empty_number_or_prefix">Số điện thoại hoặc đầu số không được để trống.</string>
+    <string name="msg_prefix_too_short">Đầu số phải có ít nhất 2 ký tự.</string>
+    <string name="msg_invalid_phone_format">Định dạng số điện thoại không hợp lệ.</string>
+    <string name="msg_duplicate_report_throttled">Số này vừa được bạn báo cáo gần đây.</string>
+    <string name="msg_rule_name_pattern_required">Cần nhập tên quy tắc và mẫu số.</string>
+    <string name="msg_backup_too_large">Tệp sao lưu vượt quá giới hạn an toàn 2MB.</string>
+    <string name="msg_backup_malformed">Tệp JSON sao lưu không đúng định dạng.</string>
+    <string name="msg_backup_unsupported_version">Không hỗ trợ phiên bản sao lưu: %1$d</string>
+    <string name="msg_rate_limited">Đang giới hạn tần suất; hiển thị dữ liệu cục bộ</string>
+    <string name="msg_remote_unavailable">Máy chủ mở rộng không khả dụng (%1$s); hiển thị dữ liệu cục bộ</string>
+    <string name="msg_remote_no_reports">Chưa có báo cáo từ máy chủ mở rộng</string>
+    <string name="msg_remote_synced">Đã đồng bộ từ máy chủ mở rộng</string>
+    <string name="msg_offline_disabled">Đang tắt tra cứu trực tuyến hoặc chưa cấu hình máy chủ.</string>
+    <string name="msg_https_required">Địa chỉ máy chủ phải sử dụng HTTPS.</string>
+    <string name="msg_report_stored_local">Đã lưu cục bộ; chưa cấu hình máy chủ cộng đồng.</string>
+
+    <!-- Nhãn số & vùng -->
+    <string name="num_hidden_display">Số ẩn / Riêng tư</string>
+    <string name="region_unavailable">Không khả dụng</string>
+    <string name="region_emergency">Dịch vụ khẩn cấp</string>
+    <string name="region_vietnam">Việt Nam</string>
+    <string name="region_unknown">Không xác định</string>
+    <string name="region_international_format">Quốc tế (+%1$s)</string>
+    <string name="carrier_emergency">Khẩn cấp</string>
+    <string name="carrier_toll_free">Tổng đài miễn phí 1800</string>
+    <string name="carrier_service_1900">Tổng đài dịch vụ 1900</string>
+    <string name="carrier_landline_hn">Máy bàn (Hà Nội)</string>
+    <string name="carrier_landline_hcm">Máy bàn (TP.HCM)</string>
+    <string name="carrier_landline_vn">Máy bàn (Việt Nam)</string>
+    <string name="carrier_mvno">Mạng di động ảo (MVNO)</string>
+    <string name="carrier_vn_default">Nhà mạng Việt Nam</string>
+
+    <!-- Nguồn dữ liệu & nhãn hệ thống -->
+    <string name="src_emergency_plan">Hệ thống khẩn cấp</string>
+    <string name="src_local_policy">Chính sách cục bộ</string>
+    <string name="src_user_whitelist">Danh sách tin cậy (%1$s)</string>
+    <string name="src_call_presentation">Quy tắc hiển thị số</string>
+    <string name="src_user_blocklist">Danh sách chặn (%1$s)</string>
+    <string name="src_user_blocklist_prefix">Đầu số chặn (%1$s)</string>
+    <string name="src_local_intelligence">Bộ lọc thông minh cục bộ</string>
+    <string name="src_vn_numbering_heuristic">Phân tích đầu số Việt Nam</string>
+    <string name="src_mvno_heuristic">Phân tích đầu số mạng ảo</string>
+    <string name="src_community_reports">Báo cáo cục bộ &amp; cộng đồng</string>
+    <string name="src_remote_provider">Máy chủ uy tín (%1$s)</string>
+    <string name="src_sync_provider">Đồng bộ dữ liệu (%1$s)</string>
+    <string name="label_emergency_services">Dịch vụ khẩn cấp</string>
+    <string name="label_private_hidden">Số ẩn / Giấu số</string>
+    <string name="report_status_aggregated">Đã lưu cục bộ</string>
+    <string name="report_status_verified">Đã gửi &amp; xác thực</string>
+    <string name="note_user_reported_safe">Người dùng báo cáo an toàn</string>
+
+    <plurals name="plurals_reports_count">
+        <item quantity="other">%1$d lượt báo cáo</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cuộc gọi thông minh",
+  "description": "Ứng dụng quản lý cuộc gọi, nhận diện người gọi, chống spam và lừa đảo tối ưu cho Samsung Galaxy cùng trợ lý AI bảo mật.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,193 @@
+================================================================================
+EXPORT MANIFEST — CUỘC GỌI THÔNG MINH (SAMSUNG SMART CALL MANAGER / SSCM)
+Phiên bản bàn giao độc lập cho môi trường DTminal (Android ARM64 / aarch64)
+================================================================================
+
+1. THÔNG TIN ỨNG DỤNG & CẤU HÌNH BUILD
+--------------------------------------------------------------------------------
+Tên ứng dụng             : Cuộc gọi thông minh (Smart Call)
+Application ID           : com.aistudio.smartcall.qxkpzm
+Namespace                : com.example
+Version Code             : 1
+Version Name             : 1.0
+Min SDK                  : 26 (Android 8.0)
+Compile SDK              : 36.1
+Target SDK               : 36
+Ngôn ngữ mặc định        : Tiếng Việt (vi-VN) + hỗ trợ chuyển đổi English (en)
+Gradle Wrapper           : 9.3.1 (kèm gradlew, gradlew.bat, gradle-wrapper.jar)
+Android Gradle Plugin    : 9.1.1
+Kotlin / Compose / Serial: 2.4.21
+KSP                      : 2.3.14
+Room                     : 2.7.0 (11 entities + schema 1.json)
+Firebase BOM             : 35.1.0 (Firebase AI Logic + App Check)
+Robolectric              : 4.16.1
+JDK mục tiêu             : OpenJDK / Temurin 21 (tối thiểu JDK 17)
+
+2. THỐNG KÊ KIỂM KÊ TỆP XUẤT KHẨU
+--------------------------------------------------------------------------------
+Tổng số tệp trong gói    : 122 tệp
+- Tệp mã nguồn Kotlin    : 36 tệp (app/src/main/java/...)
+- Tệp tài nguyên Android : 27 tệp (app/src/main/res/...)
+- AndroidManifest.xml    : 1 tệp
+- Room Schema JSON       : 1 tệp (app/schemas/com.example.core.database.SscmDatabase/1.json)
+- Tệp Unit/Robolectric   : 6 tệp / 18 bài kiểm thử (app/src/test/...)
+- Tệp AndroidTest mẫu    : 1 tệp (app/src/androidTest/...)
+- Script tự động DTminal : 8 tệp Bash (scripts/*.sh, quyền thực thi +x)
+- Tài liệu DTminal mới   : 8 tệp Markdown tiếng Việt
+- Tài liệu dự án sẵn có  : 17 tệp Markdown (tiếng Việt & tiếng Anh)
+- Tệp cấu hình Gradle    : 9 tệp (build.gradle.kts, settings.gradle.kts, gradle.properties,
+                           gradle/libs.versions.toml, gradle wrapper, app/build.gradle.kts,
+                           app/proguard-rules.pro, .gitignore, app/.gitignore)
+- Cấu hình & chữ ký Debug: app/google-services.json (giữ nguyên cho gói bàn giao riêng tư),
+                           debug.keystore, debug.keystore.base64, .env.example, metadata.json
+
+Thư mục tạm đã loại trừ khỏi gói nguồn:
+- .gradle/, .kotlin/, .build-outputs/, build/, app/build/, app/.cxx/, build-logs/
+- Không bao gồm tệp .env hoặc keystore Release cá nhân.
+
+3. THÔNG TIN GÓI NÉN NGUỒN (ARCHIVE)
+--------------------------------------------------------------------------------
+Tên tệp nén              : SmartCall-DTminal-Source.zip
+Dung lượng chính xác     : 1702176 bytes (~1.62 MiB)
+SHA-256                  : 6af009d6b0810d535980b6bdd57d06b89028e203b0998b3bac0f8a2363e27468
+Kiểm tra toàn vẹn ZIP    : unzip -tq SmartCall-DTminal-Source.zip -> ĐẠT (0 lỗi)
+
+4. TRẠNG THÁI XÁC MINH & ĐÓNG GÓI
+--------------------------------------------------------------------------------
+- Môi trường xác minh    : Container Linux x86_64, OpenJDK 21.0.13.1, Gradle 9.3.1
+- Kiểm thử tự động       : 18/18 test ĐẠT (Passed: 18, Failed: 0, Skipped: 0)
+                           qua ./scripts/run-tests.sh
+- Debug APK              : ĐÃ BIÊN DỊCH & XÁC MINH (app/build/outputs/apk/debug/app-debug.apk,
+                           25706767 bytes, chữ ký debug v2 hợp lệ, không chứa lib/*.so ->
+                           tương thích phổ quát ARM64 / Samsung Galaxy A73)
+- Release APK & AAB      : CHƯA BIÊN DỊCH trong container vì không có keystore phát hành riêng
+                           của người dùng (KEYSTORE_PATH / STORE_PASSWORD / KEY_PASSWORD).
+                           Biên dịch trực tiếp trên DTminal sau khi nạp keystore theo DTMINAL_RELEASE.md.
+- Xác minh trên DTminal  : CHƯA CHẠY TRỰC TIẾP TRÊN THIẾT BỊ ARM64 (cần giải nén trên Galaxy A73,
+                           thiết lập JDK 21 aarch64 + Android SDK + aapt2 ARM64 theo DTMINAL_INSTALL.md
+                           và chạy ./scripts/check-environment.sh -> ./scripts/build-debug.sh).
+
+5. DANH SÁCH ĐẦY ĐỦ 122 TỆP TRONG SmartCall-DTminal-Source.zip
+--------------------------------------------------------------------------------
+API_SPECIFICATION.md
+ARCHITECTURE.md
+BUILD_AND_RELEASE.md
+CHANGELOG.md
+CHINH_SACH_QUYEN_RIENG_TU_VI.md
+DATABASE_SCHEMA.md
+DTMINAL_BUILD.md
+DTMINAL_DEPENDENCIES.md
+DTMINAL_INSTALL.md
+DTMINAL_RELEASE.md
+DTMINAL_TROUBLESHOOTING.md
+ENVIRONMENT_VARIABLES.md
+HUONG_DAN_CAI_DAT.md
+HUONG_DAN_SU_DUNG.md
+KNOWN_ISSUES.md
+PERMISSIONS.md
+PRIVACY_POLICY.md
+PROJECT_STRUCTURE.md
+README.md
+README_DTminal.md
+README_VI.md
+SECURITY.md
+TAI_LIEU_KY_THUAT_VI.md
+TECHNICAL_SPECIFICATION.md
+TESTING.md
+.env.example
+.gitignore
+build.gradle.kts
+debug.keystore
+debug.keystore.base64
+gradle.properties
+gradlew
+gradlew.bat
+metadata.json
+settings.gradle.kts
+gradle/libs.versions.toml
+gradle/wrapper/gradle-wrapper.jar
+gradle/wrapper/gradle-wrapper.properties
+scripts/build-bundle.sh
+scripts/build-debug.sh
+scripts/build-release.sh
+scripts/check-environment.sh
+scripts/clean.sh
+scripts/run-tests.sh
+scripts/setup-dtminal.sh
+scripts/verify-artifacts.sh
+app/.gitignore
+app/build.gradle.kts
+app/google-services.json
+app/proguard-rules.pro
+app/schemas/com.example.core.database.SscmDatabase/1.json
+app/src/androidTest/java/com/example/ExampleInstrumentedTest.kt
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/example/MainActivity.kt
+app/src/main/java/com/example/SscmApplication.kt
+app/src/main/java/com/example/core/ai/SecurityAssistantRepository.kt
+app/src/main/java/com/example/core/boot/BootCompletedReceiver.kt
+app/src/main/java/com/example/core/common/LocaleHelper.kt
+app/src/main/java/com/example/core/common/LocalizedLabels.kt
+app/src/main/java/com/example/core/common/PhoneNumberNormalizer.kt
+app/src/main/java/com/example/core/data/repository/SscmRepository.kt
+app/src/main/java/com/example/core/database/SscmDatabase.kt
+app/src/main/java/com/example/core/database/SscmDatabaseSeeder.kt
+app/src/main/java/com/example/core/database/dao/SscmDaos.kt
+app/src/main/java/com/example/core/database/entity/SscmEntities.kt
+app/src/main/java/com/example/core/domain/engine/SmartSpamDetectionEngine.kt
+app/src/main/java/com/example/core/domain/model/DomainModels.kt
+app/src/main/java/com/example/core/network/NetworkProviders.kt
+app/src/main/java/com/example/core/security/AppCheckInitializer.kt
+app/src/main/java/com/example/core/security/BackupManager.kt
+app/src/main/java/com/example/core/synchronization/SpamSyncWorker.kt
+app/src/main/java/com/example/core/telephony/NotificationHelper.kt
+app/src/main/java/com/example/core/telephony/SamsungDeviceCompatibilityHelper.kt
+app/src/main/java/com/example/core/telephony/SscmCallScreeningService.kt
+app/src/main/java/com/example/di/AppContainer.kt
+app/src/main/java/com/example/feature/ai/AiAssistantScreen.kt
+app/src/main/java/com/example/feature/callhistory/RecentCallsScreen.kt
+app/src/main/java/com/example/feature/components/SharedComponents.kt
+app/src/main/java/com/example/feature/home/HomeScreen.kt
+app/src/main/java/com/example/feature/lists/ListsScreens.kt
+app/src/main/java/com/example/feature/lookup/LookupAndStatsScreens.kt
+app/src/main/java/com/example/feature/navigation/SscmAppShell.kt
+app/src/main/java/com/example/feature/settings/SettingsScreen.kt
+app/src/main/java/com/example/feature/spamprotection/SpamProtectionScreen.kt
+app/src/main/java/com/example/feature/viewmodel/AiChatViewModel.kt
+app/src/main/java/com/example/feature/viewmodel/SscmViewModel.kt
+app/src/main/java/com/example/ui/theme/Color.kt
+app/src/main/java/com/example/ui/theme/Theme.kt
+app/src/main/java/com/example/ui/theme/Type.kt
+app/src/main/res/drawable/ic_call_shield_fg.png
+app/src/main/res/drawable/ic_launcher_background.xml
+app/src/main/res/drawable/ic_launcher_foreground.xml
+app/src/main/res/drawable/img_protection_banner_1796924936917.jpg
+app/src/main/res/font/jetbrains_mono.ttf
+app/src/main/res/font/plus_jakarta_sans.ttf
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+app/src/main/res/mipmap-hdpi/ic_launcher.png
+app/src/main/res/mipmap-hdpi/ic_launcher_round.png
+app/src/main/res/mipmap-mdpi/ic_launcher.png
+app/src/main/res/mipmap-mdpi/ic_launcher_round.png
+app/src/main/res/mipmap-xhdpi/ic_launcher.png
+app/src/main/res/mipmap-xhdpi/ic_launcher_round.png
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+app/src/main/res/values/colors.xml
+app/src/main/res/values/firebase_applet_config.xml
+app/src/main/res/values/strings.xml
+app/src/main/res/values/themes.xml
+app/src/main/res/values-en/strings.xml
+app/src/main/res/xml/backup_rules.xml
+app/src/main/res/xml/data_extraction_rules.xml
+app/src/main/res/xml/locales_config.xml
+app/src/main/res/xml/network_security_config.xml
+app/src/test/java/com/example/ExampleRobolectricTest.kt
+app/src/test/java/com/example/ExampleUnitTest.kt
+app/src/test/java/com/example/LocalizationTest.kt
+app/src/test/java/com/example/PhoneNumberNormalizerTest.kt
+app/src/test/java/com/example/SmartSpamDetectionEngineTest.kt
+app/src/test/java/com/example/SscmDatabaseAndBackupTest.kt
